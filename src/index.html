@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Daily Focus Board</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header>
+        <h1>Daily Focus Board</h1>
+        <p>Track a few important tasks for today.</p>
+      </header>
+
+      <form id="task-form" class="task-form">
+        <input
+          id="task-input"
+          type="text"
+          placeholder="Add a focus task..."
+          maxlength="80"
+          required
+        />
+        <button type="submit">Add</button>
+      </form>
+
+      <ul id="task-list" class="task-list"></ul>
+
+      <div class="actions">
+        <button id="clear-btn" type="button" class="secondary">Clear all</button>
+        <p id="status" class="status">No tasks yet.</p>
+      </div>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
