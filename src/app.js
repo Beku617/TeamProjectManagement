@@ -67,3 +67,4 @@ clearBtn.addEventListener("click", () => {
 });
 
 updateStatus();
+// urnaa
