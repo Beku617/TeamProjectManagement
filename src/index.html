@@ -3,14 +3,23 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Daily Focus Board</title>
+    <title>Team Portfolio | Daily Focus Board</title>
     <link rel="stylesheet" href="./style.css" />
   </head>
   <body>
     <main class="container">
-      <header>
+      <header class="hero">
+        <p class="eyebrow">Team Portfolio</p>
         <h1>Daily Focus Board</h1>
-        <p>Track a few important tasks for today.</p>
+        <p class="subtitle">
+          A compact productivity app built by Team Bilguun to practice real
+          pull-request collaboration.
+        </p>
+        <ul class="hero-meta" aria-label="Project metadata">
+          <li><strong>Team:</strong> Bilguun</li>
+          <li><strong>Origin:</strong> ProjectManagerProject</li>
+          <li><strong>Stack:</strong> HTML, CSS, JavaScript</li>
+        </ul>
       </header>
 
       <form id="task-form" class="task-form">
@@ -30,6 +39,33 @@
         <button id="clear-btn" type="button" class="secondary">Clear all</button>
         <p id="status" class="status">No tasks yet.</p>
       </div>
+
+      <section class="portfolio" aria-label="Team collaboration highlights">
+        <h2>Collaboration Snapshot</h2>
+        <div class="portfolio-grid">
+          <article class="portfolio-card">
+            <h3>Scope</h3>
+            <p>
+              Keep features intentionally small so each pull request stays easy
+              to review and merge.
+            </p>
+          </article>
+          <article class="portfolio-card">
+            <h3>Workflow</h3>
+            <p>
+              Branch per task, focused commits, and peer review before merging
+              into <code>main</code>.
+            </p>
+          </article>
+          <article class="portfolio-card">
+            <h3>Outcome</h3>
+            <p>
+              A simple daily planner with clear UX and a clean codebase for
+              future team extensions.
+            </p>
+          </article>
+        </div>
+      </section>
     </main>
 
     <script src="./app.js"></script>
