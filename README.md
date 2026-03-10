@@ -1,13 +1,32 @@
-# Tiny Team Project: Daily Focus Board  
-*Originally: ProjectManagerProject by Team Bilguun*  
+# Team Portfolio: Daily Focus Board
+*Originally built as ProjectManagerProject by Team Bilguun*
 
-This is a small, real project for practicing team collaboration with pull requests.
+This repository is the team portfolio version of our Daily Focus Board project. It demonstrates both the product outcome and how we collaborate through small pull requests.
 
-## What it does
+## Project overview
 
-The app lets users add and manage short "focus tasks" for the day in a simple web page.
+Daily Focus Board is a lightweight web app for planning a small set of daily priorities. Users can:
 
-## Project structure
+- Add a focus task
+- Mark tasks as completed
+- Delete individual tasks
+- Clear the full list
+- Track completion status in real time
+
+## Team collaboration highlights
+
+- We split work into small, reviewable pull requests.
+- Each teammate focuses on one feature at a time to reduce merge conflicts.
+- We keep changes scoped to one concern (copy, styling, behavior).
+- We review code for readability, consistency, and UI behavior.
+
+## Tech stack
+
+- HTML
+- CSS
+- Vanilla JavaScript
+
+## Repository structure
 
 ```
 .
@@ -21,24 +40,16 @@ The app lets users add and manage short "focus tasks" for the day in a simple we
 
 ## Run locally
 
-1. Open `src/index.html` in your browser.
-2. Add a task from the input box.
-3. Mark tasks done or remove them.
+1. Open `src/index.html` in a browser.
+2. Add a task from the input field.
+3. Mark tasks done or delete them.
+4. Use `Clear all` to reset the board.
 
-## Starter tasks (one PR per teammate)
+## Suggested PR roadmap for teammates
 
 1. Update page copy
-   - Improve title/subtitle text in `src/index.html`.
-2. Add due-date field
-   - Add optional due-date input and show it in each task card.
-3. Improve styling
-   - Refine spacing/colors in `src/style.css` (keep layout responsive).
-4. Add task counter
-   - Show total and completed counts in the UI using `src/app.js`.
-5. Add keyboard shortcut
-   - Add a shortcut (for example `/`) to focus the task input.
-
-## Collaboration goal
-
-Keep each PR small and focused so merge conflicts stay minimal.
+2. Add optional due date support
+3. Improve spacing and color system
+4. Add richer task counters and progress display
+5. Add keyboard shortcuts for faster task entry
 
